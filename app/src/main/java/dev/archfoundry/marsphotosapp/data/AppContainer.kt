@@ -20,7 +20,7 @@ class DefaultAppContainer : AppContainer{
         retrofit.create(MarsApiService::class.java)
     }
     override val marsPhotoRepository: MarsPhotoRepository by lazy {
-        NetworkMarsPhotosRepository()
+        NetworkMarsPhotosRepository(retrofitService)
     }
 
 }
